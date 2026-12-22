@@ -2,6 +2,11 @@
 
 Release History
 ===============
+2.0.0
++++++++++++++++++++
+* BREAKING CHANGE: Requires Azure CLI 2.69.0 or later; older CLI versions are no longer supported.
+* Migrate code from the Compute SDK to AAZ.
+
 1.10.0
 +++++++++++++++++++
 * Microsoft.ChaosStudio: optionally require the expected Workspace Connection endpoint before subscriber activation, without overriding the assigned endpoint.
