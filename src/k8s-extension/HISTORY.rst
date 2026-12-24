@@ -2,10 +2,10 @@
 
 Release History
 ===============
-2.0.0
+1.11.0
 +++++++++++++++++++
-* BREAKING CHANGE: Requires Azure CLI 2.69.0 or later; older CLI versions are no longer supported.
-* Migrate code from the Compute SDK to AAZ.
+* BREAKING CHANGE: Starting with this release, k8s-extension requires Azure CLI 2.69.0 or later.
+* Microsoft.virtualnodes: Use Azure CLI's AAZ operation to look up VM sizes during node pool validation.
 
 1.10.0
 +++++++++++++++++++
